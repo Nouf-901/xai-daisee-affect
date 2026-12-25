@@ -17,7 +17,7 @@ Some notebooks contain code comments in Arabic.
 
 ## Notebooks
 
-All notebooks are in `notebooks/`. They are listed below in the order they were run. Several notebooks have numbered copies (`-2`, `-3`, ...). These copies run the same code for a different affective state or a different set of seeds, because the runs were split to fit Kaggle's time limits.
+All notebooks are in the root of this repository. They are listed below in the order they were run. Several notebooks have numbered copies (`-2`, `-3`, ...). These copies run the same code for a different affective state or a different set of seeds, because the runs were split to fit Kaggle's time limits.
 
 ### 1. Data and landmark extraction
 | Notebook | Purpose |
