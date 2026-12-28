@@ -60,9 +60,9 @@ All notebooks are in the root of this repository. They are listed below in the o
 |---|---|
 | `daisee-imp7-feedback.ipynb` | Rule-based feedback policy with the facial-feature detectors |
 | `daisee-imp9-feedback-policy.ipynb` | Alternative feedback-policy configurations |
-| `daisee-imp10-per-state.ipynb` | Per-state diagnostic analyses |
+| `daisee-imp10-per-state.ipynb` | Per-state diagnostic analyses and label-permutation sanity check |
 | `daisee-imp11-subject-bootstrap.ipynb` | Subject-level bootstrap confidence intervals |
-| `daisee-imp12-effect-sizes.ipynb` | Effect sizes, Holm correction, seed-level tests, gender permutation test and label-permutation sanity check |
+| `daisee-imp12-effect-sizes.ipynb` | Effect sizes, Holm correction, seed-level tests, gender permutation test
 
 ## Citation
 
