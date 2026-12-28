@@ -9,7 +9,7 @@ The study adapts the Integrated Gradients (IG)-based landmark-selection approach
 
 ## Data
 
-The DAiSEE dataset (Gupta et al., 2016) is **not included** in this repository. Please request it from its authors: https://people.iith.ac.in/vineethnb/resources/daisee/
+The DAiSEE dataset (Gupta et al., 2018) is **not included** in this repository. Please request it from its authors: https://people.iith.ac.in/vineethnb/resources/daisee/
 
 The notebooks were run on Kaggle (NVIDIA Tesla T4 GPUs; Python 3.13, TensorFlow 2.21, MediaPipe 0.10.35). Input paths follow Kaggle's `/kaggle/input/...` layout. To run them elsewhere, change these paths.
 
